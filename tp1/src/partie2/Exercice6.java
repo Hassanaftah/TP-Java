@@ -7,7 +7,7 @@ public class Exercice6 {
 		
 		        Scanner sc = new Scanner(System.in);
 
-		        int[] tab = new int[10];
+		         int[] tab = new int[10];
 
 		        for(int i=0;i<10;i++){
 

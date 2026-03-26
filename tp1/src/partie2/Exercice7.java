@@ -14,7 +14,7 @@ public class Exercice7 {
 
 		        for(int i=0;i<n;i++){
 
-		            System.out.print("Entrer element: ");
+		             System.out.print("Entrer element: ");
 		            tab[i] = sc.nextInt();
 
 		        }

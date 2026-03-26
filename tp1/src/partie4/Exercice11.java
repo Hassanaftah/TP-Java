@@ -14,6 +14,6 @@ public class Exercice11 {
 
 		        System.out.println("La longueur est: " + s.length());
 		    }
-		}
+		} 
 
 	

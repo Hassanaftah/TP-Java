@@ -11,7 +11,7 @@ public class Exercice13 {
 		        String s = sc.nextLine();
 
 		        String inverse = "";
-
+ 
 		        for(int i=s.length()-1;i>=0;i--){
 
 		            inverse = inverse + s.charAt(i);

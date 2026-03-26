@@ -21,7 +21,7 @@ public class Exercice14 {
 
 		        if(s.equals(inv)){
 
-		            System.out.println("Palindrome");
+		             System.out.println("Palindrome");
 
 		        }
 		        else{

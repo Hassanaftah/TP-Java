@@ -17,7 +17,7 @@ public class Exercice8 {
 
 		            for(int j=0;j<3;j++){
 
-		                matrice[i][j] = sc.nextInt();
+ 		                matrice[i][j] = sc.nextInt();
 
 		            }
 

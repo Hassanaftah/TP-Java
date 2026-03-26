@@ -9,7 +9,7 @@ public class Exercice4 {
 		        Scanner sc = new Scanner(System.in);
 
 		        System.out.print("Entrer N: ");
-		        int n = sc.nextInt();
+		         int n = sc.nextInt();
 
 		        int i = 1;
 		        int somme = 0;

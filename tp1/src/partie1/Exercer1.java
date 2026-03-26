@@ -13,7 +13,7 @@ public class Exercer1 {
 		        if (n > 0) {
 		            System.out.println("Le nombre est positif");
 		        }
-		        else if (n < 0) {
+		         else if (n < 0) {
 		            System.out.println("Le nombre est negatif");
 		        }
 		        else {

@@ -10,7 +10,7 @@ public class Exercice5 {
 		        System.out.print("Entrer la taille du tableau: ");
 		        int n = sc.nextInt();
 
-		        int[] tab = new int[n];
+		         int[] tab = new int[n];
 
 		        for(int i=0; i<n; i++){
 

@@ -17,7 +17,7 @@ public class Exercice2 {
 		        System.out.print("Entrer le deuxieme nombre: ");
 		        b = sc.nextInt();
 
-		        System.out.print("Entrer le troisieme nombre: ");
+		         System.out.print("Entrer le troisieme nombre: ");
 		        c = sc.nextInt();
 
 		        int max = a;
